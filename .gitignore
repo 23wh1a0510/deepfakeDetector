@@ -1,0 +1,6 @@
+archive (1).zip
+*.zip
+*.h5
+__pycache__/
+*.pyc
+.env
